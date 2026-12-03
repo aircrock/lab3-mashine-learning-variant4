@@ -1,6 +1,6 @@
 """Архитектуры и обучение нейронных сетей на PyTorch."""
 
-from config import SEED
+from .config import SEED
 
 import torch
 from torch import nn

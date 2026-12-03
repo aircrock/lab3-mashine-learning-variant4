@@ -3,7 +3,7 @@
 import xml.etree.ElementTree as ET
 import zipfile
 
-from config import DATASET_PATH, TRAIN_END, VALIDATION_END
+from .config import DATASET_PATH, TRAIN_END, VALIDATION_END
 
 import numpy as np
 from sklearn.preprocessing import StandardScaler

@@ -3,11 +3,11 @@
 import csv
 from pathlib import Path
 
-from config import (
+from .config import (
     FEATURE_NAMES, HORIZONS, NEURAL_MODELS, RESULTS_DIR, SPLIT_NAMES,
     TRAIN_END, VALIDATION_END,
 )
-from data_loader import load_data
+from .data_loader import load_data
 
 import matplotlib
 matplotlib.use('Agg')

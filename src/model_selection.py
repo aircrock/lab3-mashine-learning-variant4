@@ -1,6 +1,6 @@
 """Сеточный поиск гиперпараметров по валидационной выборке."""
 
-from evaluation import calculate_metrics
+from .evaluation import calculate_metrics
 from sklearn.model_selection import ParameterGrid
 
 

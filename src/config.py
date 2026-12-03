@@ -8,7 +8,7 @@ for variable in ('OMP_NUM_THREADS', 'MKL_NUM_THREADS', 'OPENBLAS_NUM_THREADS'):
     os.environ[variable] = '1'
 
 SEED = 42
-PROJECT_ROOT = Path(__file__).resolve().parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATASET_PATH = PROJECT_ROOT / 'data' / 'Lab3_Dataset.xlsx'
 RESULTS_DIR = PROJECT_ROOT / 'results'
 FEATURE_NAMES = ['a', 'b', 'c', 'd', 'e']

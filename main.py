@@ -1,18 +1,18 @@
 """Лабораторная работа № 3, вариант 4. Точка входа проекта."""
 
-from config import HORIZONS, NEURAL_MODELS, RESULTS_DIR, SCALING_MODES, SEED
+from src.config import HORIZONS, NEURAL_MODELS, RESULTS_DIR, SCALING_MODES, SEED
 
 import numpy as np
 import torch
 
-from base_models import fit_linear_regression, fit_nonlinear_regression
-from data_loader import load_data, prepare_data, split_data
-from ensemble_models import ENSEMBLE_MODELS
-from evaluation import ExperimentResults
-from model_selection import select_model
-from neural_nets import train_neural_network
-from single_models import SINGLE_MODELS
-from visualization import (
+from src.base_models import fit_linear_regression, fit_nonlinear_regression
+from src.data_loader import load_data, prepare_data, split_data
+from src.ensemble_models import ENSEMBLE_MODELS
+from src.evaluation import ExperimentResults
+from src.model_selection import select_model
+from src.neural_nets import train_neural_network
+from src.single_models import SINGLE_MODELS
+from src.visualization import (
     plot_decision_tree,
     plot_initial_data,
     plot_learning_curves,
@@ -107,10 +107,10 @@ def main():
     render_summary(RESULTS_DIR)
 
     try:
-        from export_xlsx import export
+        from src.export_xlsx import export
         export(RESULTS_DIR)
     except ImportError:
-        print('Установите зависимости и запустите export_xlsx.py')
+        print('Установите зависимости и запустите python -m src.export_xlsx')
 
     results.print_summary()
     print('DONE', flush=True)

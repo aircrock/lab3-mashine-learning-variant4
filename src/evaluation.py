@@ -3,7 +3,7 @@
 import csv
 import json
 
-from config import FEATURE_NAMES, RESULTS_DIR, SPLIT_NAMES
+from .config import FEATURE_NAMES, RESULTS_DIR, SPLIT_NAMES
 
 import numpy as np
 

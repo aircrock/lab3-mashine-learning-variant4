@@ -4,7 +4,7 @@ import csv
 import json
 from pathlib import Path
 
-from config import FEATURE_NAMES, HORIZONS, RESULTS_DIR
+from .config import FEATURE_NAMES, HORIZONS, RESULTS_DIR
 
 
 def optional_float(value):

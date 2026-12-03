@@ -16,16 +16,17 @@ python main.py
 | Файл | Назначение |
 | --- | --- |
 | `main.py` | Последовательный запуск 30 экспериментов |
-| `config.py` | Общие настройки, пути и seed |
-| `data_loader.py` | Загрузка, разбиение и масштабирование данных |
-| `base_models.py` | Парная, множественная и нелинейная регрессии |
-| `single_models.py` | Сетки параметров KNN, SVR и Decision Tree |
-| `ensemble_models.py` | Сетки параметров Random Forest, Bagging и Gradient Boosting |
-| `model_selection.py` | Подбор гиперпараметров по валидационной выборке |
-| `neural_nets.py` | Архитектуры и обучение персептрона, MLP и ResNet-MLP |
-| `evaluation.py` | MAE, MSE, R и сохранение метрик и прогнозов |
-| `visualization.py` | Графики исходных данных, прогнозов и ошибок |
-| `export_xlsx.py` | Формирование итоговой таблицы Excel |
+| `src/__init__.py` | Инициализация пакета исходного кода |
+| `src/config.py` | Общие настройки, пути и seed |
+| `src/data_loader.py` | Загрузка, разбиение и масштабирование данных |
+| `src/base_models.py` | Парная, множественная и нелинейная регрессии |
+| `src/single_models.py` | Сетки параметров KNN, SVR и Decision Tree |
+| `src/ensemble_models.py` | Сетки параметров Random Forest, Bagging и Gradient Boosting |
+| `src/model_selection.py` | Подбор гиперпараметров по валидационной выборке |
+| `src/neural_nets.py` | Архитектуры и обучение персептрона, MLP и ResNet-MLP |
+| `src/evaluation.py` | MAE, MSE, R и сохранение метрик и прогнозов |
+| `src/visualization.py` | Графики исходных данных, прогнозов и ошибок |
+| `src/export_xlsx.py` | Формирование итоговой таблицы Excel |
 
 ## Результаты
 
@@ -39,8 +40,8 @@ python main.py
 Для повторного построения сводных графиков и экспорта Excel без обучения:
 
 ```bash
-python visualization.py
-python export_xlsx.py
+python -m src.visualization
+python -m src.export_xlsx
 ```
 
 Отчёт — `Отчет_ЛР3_вариант4.pdf`.

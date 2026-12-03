@@ -1,7 +1,7 @@
 """Парная, множественная и нелинейная регрессии."""
 
-from config import FEATURE_NAMES
-from evaluation import calculate_metrics
+from .config import FEATURE_NAMES
+from .evaluation import calculate_metrics
 
 import numpy as np
 from scipy.optimize import curve_fit
